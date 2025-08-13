@@ -5,7 +5,7 @@ A local, open-source AI agent that scrapes live fantasy football player news, th
 
 ---
 
-## 🚀 Features
+## Features
 
 - **Scrapes live player news** from FantasyPros
 - **Summarizes player outlook** using local LLMs (Mistral, GPT-OSS)
@@ -15,7 +15,7 @@ A local, open-source AI agent that scrapes live fantasy football player news, th
 
 ---
 
-## 🛠️ Quick Start
+## Quick Start
 
 ### 1. Clone this repo
 
@@ -57,7 +57,7 @@ python main.py
 
 ---
 
-## 🧪 Example Output
+## Example Output
 
 ```
 Enter a player name: Tyreek Hill
@@ -71,7 +71,7 @@ Tyreek Hill’s status for Week 1 is uncertain...
 
 ---
 
-## 🗂️ Project Structure
+## Project Structure
 
 ```
 fantasy-football-agent/
@@ -87,7 +87,7 @@ fantasy-football-agent/
 
 ---
 
-## 📦 Requirements
+## Requirements
 
 * Python 3.9+
 * [Ollama](https://ollama.com/)
@@ -95,7 +95,7 @@ fantasy-football-agent/
 
 ---
 
-## 🧠 About the Models
+## About the Models
 
 * [Mistral](https://ollama.com/library/mistral): fast, strong summarizer, great for local/offline use
 * [GPT-OSS:20B](https://ollama.com/library/gpt-oss): OpenAI’s new open-weight model, strong for reasoning and summarization
